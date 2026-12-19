@@ -1,4 +1,3 @@
-
 alias acs='apt-cache search'
 alias fc='fc -e vim'
 alias gadd='git add'
@@ -11,7 +10,6 @@ alias pdftex='echo Are you sure you do not mean pdflatex?'
 alias python=python3
 alias st='git status'
 alias sysupgrade='sudo apt update; sudo apt upgrade; sudo apt autoremove'
-alias tf='terraform'
 alias venv='. ./venv/bin/activate'
 alias vim='vim -p'
 alias xo=xdg-open
@@ -39,13 +37,4 @@ how_in () {
 
 if [ `which X` ]; then
   setxkbmap -option caps:escape
-  alias qutebrowser='qutebrowser --backend webengine'
-  function twitch {
-    quali=$2
-    if [ -e $quali ] 
-    then
-      quali='480p'
-    fi
-    livestreamer twitch.tv/$1 $quali
-  }
 fi
